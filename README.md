@@ -7,7 +7,7 @@
 Compatible with:
 
 - [TheOfficialFloW / Adrenaline v7](https://github.com/TheOfficialFloW/Adrenaline)
-- [isage / Adrenaline 8.0.2](https://github.com/isage/Adrenaline)
+- [isage / Adrenaline 8.0.2 and 8.1.0](https://github.com/isage/Adrenaline)
 
 ---
 
@@ -21,7 +21,7 @@ ABM does **not** change the global PSP CPU speed of Adrenaline; per-bubble CPU o
 
 ## Important
 
-1. Install **TheOfficialFloW Adrenaline v7** or **isage Adrenaline 8.0.2** and open Adrenaline at least once so it works.
+1. Install **TheOfficialFloW Adrenaline v7** or **isage Adrenaline 8.0.2 / 8.1.0** and open Adrenaline at least once so it works.
 2. Recommended `ur0:tai/config.txt` (under `*KERNEL`):
 
 ```
@@ -118,8 +118,10 @@ Merged community work from **shoui520** and restored official ABM features:
 |------|------|
 | `modules/sce_module_abm_v7/` | Modules ABM installs for **Adrenaline v7** (TheOfficialFloW) |
 | `modules/sce_module_abm_8.0.2/` | Modules ABM installs for **Adrenaline 8.0.2** (isage) |
+| `modules/sce_module_abm_8.1.0/` | Modules ABM installs for **Adrenaline 8.1.0** (isage) |
 | `bubbles/restore_adrenaline_v7/sce_module/` | Original modules to **restore** v7 |
 | `bubbles/restore_adrenaline_8.0.2/sce_module/` | Original modules to **restore** 8.0.2 |
+| `bubbles/restore_adrenaline_8.1.0/sce_module/` | Original modules to **restore** 8.1.0 |
 
 ABM only replaces files under `ux0:app/PSPEMUCFW/sce_module/` when fingerprints match a supported family.
 
@@ -144,7 +146,7 @@ ABM respects the console’s accept/cancel button region.
 | **START** | Extra Settings |
 | **Right analog up + Up** | Template style for selection |
 
-**Extra Settings** includes defaults (bubble ID, 8-bit convert, sort, color, name, template, language), **Check Adrenaline**, **ABM Update**, language download, and **Restore Adrenaline** (v7 or 8.0.2 according to detection).
+**Extra Settings** includes defaults (bubble ID, 8-bit convert, sort, color, name, template, language), **Check Adrenaline**, **ABM Update**, language download, and **Restore Adrenaline** (v7, 8.0.2 or 8.1.0 according to detection).
 
 **Bubble edit (Triangle)** — driver, execute bin, customized, PS button mode, suspend, plugins, NonpDRM, high memory, CPU speed; path and title can be edited when needed.
 
